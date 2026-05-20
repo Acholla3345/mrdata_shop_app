@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549916528809",
+    "project_id": "mrdata-portfolio",
+    "storage_bucket": "mrdata-portfolio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549916528809:android:6e4ecb6698d3f8632219b8",
+        "android_client_info": {
+          "package_name": "com.example.mrdata_shop_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuZtu6VIdWEmTYInUnr3aoBwnnC4E5ckI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
